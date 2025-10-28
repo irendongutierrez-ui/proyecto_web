@@ -1,0 +1,93 @@
+/* fuentes */
+body {
+    /* Usamos la fuente 'Inter' */
+    font-family: 'Inter', sans-serif;
+    /* nav fijo */
+    scroll-padding-top: 70px; 
+}
+
+/* Colores BS */
+/* Define los colores primarios de Bootstrap */
+:root {
+    --bs-primary: #007bff;
+    --bs-primary-rgb: 0, 123, 255;
+}
+
+.btn-primary {
+    --bs-btn-bg: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #0056b3;
+    --bs-btn-hover-border-color: #0056b3;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #f0f8ff;
+    --bs-btn-hover-color: #007bff;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+/* Estilos de Componentes */
+
+/* Logo */
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #0056b3;
+}
+.logo-footer {
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+/* Sección Hero */
+.hero-split {
+    padding: 4rem 0;
+    background-color: #ffffff;
+}
+.hero-text h1 {
+    font-weight: 900;
+    color: #0056b3;
+}
+.hero-image {
+    height: 500px;
+    background-image: url('https://thumbs.dreamstime.com/b/un-lindo-empresario-de-caricaturas-señala-para-atraer-la-atención-sobre-información-importante-ilustración-del-vector-feliz-271904322.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+/* Sección "Sobre Nosotros" */
+.about-image {
+    background: url('https://media.istockphoto.com/id/165557671/es/vector/todo-el-mundo.jpg?s=612x612&w=0&k=20&c=JumhtoDYltf0vQVNJbVH7B10E4j1IE-yeFvTVe9rsXY=') no-repeat center center/cover;
+    height: 730px;
+    width: 110%;
+    border-radius: 16px;
+}
+.about-text h3 {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #0056b3;
+}
+
+/* Tarjetas de Servicio */
+.service-card {
+    border-radius: 1rem; /* 16px */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0, 123, 255, 0.1) !important;
+}
+
+/* Iconos del Footer */
+.social-icons a {
+    transition: color 0.3s ease;
+}
+.social-icons a:hover {
+    color: #fff !important;
+}
